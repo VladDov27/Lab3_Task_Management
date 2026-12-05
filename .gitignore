@@ -1,0 +1,7 @@
+node_modules/
+.env
+uploads/
+src/generated/
+coverage/
+.DS_Store
+*.log
